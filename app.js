@@ -1562,4 +1562,46 @@ function refreshLucide() {
   }
 }
 
-document.addEventListener("DOMContentLoaded", init);
+function mountStickyStewardBar() {
+  if (document.body.dataset.page === "lead") return;
+  let dismissed = false;
+  try {
+    dismissed = sessionStorage.getItem("orn_bar_dismissed") === "1";
+  } catch {}
+  if (dismissed) return;
+
+  const bar = document.createElement("aside");
+  bar.className = "sticky-steward-bar";
+  bar.setAttribute("aria-label", "Open Robotics stewardship bar");
+  bar.innerHTML =
+    '<div class="sticky-steward-inner">' +
+      '<div class="sticky-steward-copy"><strong>Build Open Robotics Nexus</strong> — Lead open home-robotics benchmarks or spin out a hardware venture.</div>' +
+      '<div class="sticky-steward-actions">' +
+        '<a class="ghost-button" href="lead.html">Steward Brief</a>' +
+        '<a class="solid-button" href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision →</a>' +
+        '<a class="ghost-button" href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Cofoundathon ↗</a>' +
+        '<button type="button" class="sticky-steward-close" aria-label="Dismiss stewardship bar">×</button>' +
+      '</div>' +
+    '</div>';
+  document.body.appendChild(bar);
+
+  const syncBar = () => {
+    bar.classList.toggle("is-visible", window.scrollY > 360);
+  };
+  syncBar();
+  window.addEventListener("scroll", syncBar, { passive: true });
+
+  const closeBtn = bar.querySelector(".sticky-steward-close");
+  if (closeBtn) {
+    closeBtn.addEventListener("click", () => {
+      bar.remove();
+      window.removeEventListener("scroll", syncBar);
+      try { sessionStorage.setItem("orn_bar_dismissed", "1"); } catch {}
+    });
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  init();
+  mountStickyStewardBar();
+});

@@ -95,6 +95,7 @@ def sidebar(prefix: str) -> str:
           <a href="{prefix}lanes.html" class="nav-link">Research Lanes</a>
           <a href="{prefix}index.html#benchmark" class="nav-link">Benchmarks</a>
           <a href="{prefix}agents.html" class="nav-link">Research Agents</a>
+          <a href="{prefix}lead.html" class="nav-link">Lead a mission</a>
         </nav>
         <div class="sidebar-panel">
           <span class="panel-label">Refreshed nightly</span>
@@ -337,7 +338,7 @@ def hub_page(projects: list[dict], stats: dict, generated: str) -> str:
 
 
 def sitemap(projects: list[dict], stats: dict, generated: str) -> str:
-    urls = [(BASE, ""), (BASE + "lanes.html", ""), (BASE + "agents.html", ""), (BASE + "projects/", day(generated))]
+    urls = [(BASE, ""), (BASE + "lanes.html", ""), (BASE + "agents.html", ""), (BASE + "lead.html", ""), (BASE + "projects/", day(generated))]
     urls += [(f"{BASE}projects/{p['id']}.html", day((stats.get(p["id"]) or {}).get("checked_at"))) for p in projects]
     rows = "".join(f"<url><loc>{E(u)}</loc>{f'<lastmod>{m}</lastmod>' if m else ''}</url>\n" for u, m in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n'

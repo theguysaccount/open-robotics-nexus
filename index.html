@@ -3,15 +3,64 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Open Robotics Nexus</title>
+    <title>Open Robotics Nexus — Open Humanoids, Arms &amp; Home Robots</title>
     <meta
       name="description"
-      content="A dashboard and research hub for open source robotics projects, resources, benchmarks, and discovery agents."
+      content="Explore open-source humanoids, arms, hands, and home robotics ranked nightly by verified GitHub code, CAD, BOM, firmware, simulation, and license files."
     />
+    <link rel="canonical" href="https://nexus.roboticshouse.org/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Open Robotics Nexus" />
+    <meta property="og:title" content="Open Robotics Nexus — Open Humanoids, Arms &amp; Home Robots" />
+    <meta property="og:description" content="Explore open-source humanoids, arms, hands, and home robotics ranked nightly by verified GitHub code, CAD, BOM, firmware, simulation, and license files." />
+    <meta property="og:url" content="https://nexus.roboticshouse.org/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://opengraph.githubassets.com" />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Open Robotics Nexus",
+          "url": "https://nexus.roboticshouse.org/"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does Open Robotics Nexus rank open-source robotics projects?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every night an automated GitHub Action inspects each catalog repository for seven concrete artifact classes: code, CAD, bill of materials (BOM), docs, firmware, simulation models, and an open license."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the Open Home Robot Challenge benchmark?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The target benchmark evaluates buildable prototypes under a $5,000 total BOM target, 60-minute battery runtime, 0.5 kg to 2.0 kg household manipulation, and all seven open artifact files published in the repo."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can an engineer or founder step forward to lead an Open Robotics Nexus mission?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Open-source robotics builders and founders can visit /lead.html to apply through RSIO Vision or the Persist Ventures Cofoundathon."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
     <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script defer src="https://rsio.org/vital.js" data-site="nexus.roboticshouse.org"></script>
+    <script defer src="https://rsio-capi.cuelayer.workers.dev/p.js?site=nexus.roboticshouse.org"></script>
     <script defer src="app.js"></script>
   </head>
   <body data-page="home">
@@ -32,6 +81,7 @@
           <a href="index.html#benchmark" class="nav-link" data-nav="benchmark" data-icon="target">Benchmarks</a>
           <a href="ai.html" class="nav-link" data-nav="ai" data-icon="message-square-text">Community AI</a>
           <a href="agents.html" class="nav-link" data-nav="agents" data-icon="radar">Research Agents</a>
+          <a href="lead.html" class="nav-link" data-nav="lead" data-icon="compass">Lead a mission</a>
         </nav>
 
         <div class="sidebar-panel">
@@ -51,6 +101,10 @@
             <a class="ghost-button" href="open_source_robotics_hub.md">
               <i data-lucide="file-text"></i>
               Brief
+            </a>
+            <a class="ghost-button" href="lead.html">
+              <i data-lucide="compass"></i>
+              Lead
             </a>
             <a class="solid-button" href="#catalog">
               <i data-lucide="search"></i>
@@ -204,6 +258,44 @@
               <li>Shared notes become candidate evidence for human review.</li>
               <li>Reviewed evidence improves project pages, lane maps, and scheduled discovery prompts.</li>
             </ol>
+          </div>
+        </section>
+
+        <section id="faq" class="dashboard-section faq-section" aria-labelledby="faq-heading">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Direct Answers &amp; Stewardship</p>
+              <h2 id="faq-heading">Open Robotics Nexus FAQ</h2>
+            </div>
+            <a class="solid-button" href="lead.html">
+              <i data-lucide="compass"></i>
+              Lead a mission
+            </a>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How does Open Robotics Nexus rank open-source robotics projects?</summary>
+              <p>Every night an automated GitHub Action inspects each catalog repository for seven concrete artifact classes: code, CAD, bill of materials (BOM), docs, firmware, simulation models, and an open license.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What is the Open Home Robot Challenge benchmark?</summary>
+              <p>The target benchmark evaluates buildable prototypes under a $5,000 total BOM target, 60-minute battery runtime, 0.5 kg to 2.0 kg household manipulation, and all seven open artifact files published in the repo.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How can an engineer or founder step forward to lead an Open Robotics Nexus mission?</summary>
+              <p>Open-source robotics builders and founders can visit <a href="lead.html">Lead a mission</a> to apply through <a href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision</a> or the <a href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Persist Ventures Cofoundathon</a>.</p>
+            </details>
+          </div>
+          <div class="steward-banner">
+            <div>
+              <p class="eyebrow">Founding Steward Funnel</p>
+              <p>Own an open home-robotics benchmark, CAD/BOM dataset, or robotics venture spinout from the catalog.</p>
+            </div>
+            <div class="topbar-actions left">
+              <a class="solid-button" href="lead.html">Steward Brief →</a>
+              <a class="solid-button" href="https://rsio.org/vision#join" data-vital-event="operator_applied">RSIO Vision ↗</a>
+              <a class="ghost-button" href="https://persist.org/apply-to-cofoundathon" data-vital-event="operator_applied">Cofoundathon ↗</a>
+            </div>
           </div>
         </section>
       </main>
