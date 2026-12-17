@@ -1,0 +1,22 @@
+# Open Robotics Nexus
+
+> Public research dashboard and nightly-verified open-source hardware catalog for humanoids, robotic arms, dexterous hands, mobile bases, and home robotics.
+
+- Canonical Site: https://nexus.roboticshouse.org/
+- Readiness Ranking: https://nexus.roboticshouse.org/projects/
+- Research Lanes: https://nexus.roboticshouse.org/lanes.html
+- Community AI: https://nexus.roboticshouse.org/ai.html
+- Research Agents: https://nexus.roboticshouse.org/agents.html
+- Mission Stewardship & Co-Founding: https://nexus.roboticshouse.org/lead.html
+- Sitemap: https://nexus.roboticshouse.org/sitemap.xml
+
+## Verification Methodology
+
+Every night an automated GitHub Action inspects cataloged open-source robotics repositories for seven concrete artifact classes: code, CAD, bill of materials (BOM), documentation, firmware, simulation models, and an open license.
+
+## Mission Stewardship
+
+Robotics engineers, mechatronics builders, simulation researchers, and technical founders can step forward to lead benchmarks or launch an open-hardware venture via:
+- Local Steward Page: https://nexus.roboticshouse.org/lead.html
+- RSIO Vision: https://rsio.org/vision#join
+- Persist Cofoundathon: https://persist.org/apply-to-cofoundathon
