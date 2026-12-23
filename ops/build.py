@@ -344,9 +344,14 @@ def sitemap(projects: list[dict], stats: dict, generated: str) -> str:
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}</urlset>\n'
 
 
+# AI crawlers named explicitly in robots.txt, on top of the "*" rule.
+AI_CRAWLERS = ("GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-Web", "PerplexityBot", "Google-Extended")
+
+
 def robots() -> str:
+    rules = "".join(f"User-agent: {agent}\nAllow: /\n\n" for agent in ("*", *AI_CRAWLERS))
     return ("# Served at the host root of the custom domain, so crawlers read this file's Sitemap line.\n"
-            f"User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n")
+            f"{rules}Sitemap: {BASE}sitemap.xml\n")
 
 
 # ---------------------------------------------------------------- main
