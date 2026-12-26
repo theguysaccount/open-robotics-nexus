@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T11:07:10Z",
+ "generated_at": "2026-12-26T10:38:15Z",
  "source": "GitHub REST API",
  "artifacts": [
   "code",
@@ -14,7 +14,7 @@
   "berkeley-humanoid-lite": {
    "repo": "HybridRobotics/berkeley-humanoid-lite",
    "url": "https://github.com/HybridRobotics/berkeley-humanoid-lite",
-   "stars": 2400,
+   "stars": 2402,
    "forks": 380,
    "open_issues": 8,
    "license": "MIT",
@@ -84,12 +84,12 @@
     }
    },
    "openness": 3,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "xlerobot": {
    "repo": "Vector-Wangel/XLeRobot",
    "url": "https://github.com/Vector-Wangel/XLeRobot",
-   "stars": 5982,
+   "stars": 5985,
    "forks": 654,
    "open_issues": 19,
    "license": "Apache-2.0",
@@ -160,7 +160,7 @@
     }
    },
    "openness": 5,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "alohamini": {
    "repo": "liyiteng/AlohaMini",
@@ -239,13 +239,13 @@
     }
    },
    "openness": 6,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "lekiwi": {
    "repo": "SIGRobotics-UIUC/LeKiwi",
    "url": "https://github.com/SIGRobotics-UIUC/LeKiwi",
-   "stars": 1573,
-   "forks": 174,
+   "stars": 1574,
+   "forks": 175,
    "open_issues": 15,
    "license": "Apache-2.0",
    "archived": false,
@@ -310,7 +310,7 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "low-cost-robot": {
    "repo": "AlexanderKoch-Koch/low_cost_robot",
@@ -382,13 +382,13 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "so-arm100": {
    "repo": "TheRobotStudio/SO-ARM100",
    "url": "https://github.com/TheRobotStudio/SO-ARM100",
-   "stars": 8662,
-   "forks": 821,
+   "stars": 8672,
+   "forks": 822,
    "open_issues": 99,
    "license": "Apache-2.0",
    "archived": false,
@@ -452,12 +452,12 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "am-arm": {
    "repo": "liyiteng/AM-ARM",
    "url": "https://github.com/liyiteng/AM-ARM",
-   "stars": 111,
+   "stars": 113,
    "forks": 10,
    "open_issues": 1,
    "license": "Apache-2.0",
@@ -522,7 +522,7 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "openarm": {
    "repo": "enactic/openarm",
@@ -602,12 +602,12 @@
     }
    },
    "openness": 5,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "bcn3d-moveo": {
    "repo": "BCN3D/BCN3D-Moveo",
    "url": "https://github.com/BCN3D/BCN3D-Moveo",
-   "stars": 2049,
+   "stars": 2050,
    "forks": 579,
    "open_issues": 48,
    "license": "MIT",
@@ -676,13 +676,13 @@
     }
    },
    "openness": 5,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "amazing-hand": {
    "repo": "pollen-robotics/AmazingHand",
    "url": "https://github.com/pollen-robotics/AmazingHand",
-   "stars": 2642,
-   "forks": 319,
+   "stars": 2644,
+   "forks": 320,
    "open_issues": 24,
    "license": "Apache-2.0",
    "archived": false,
@@ -761,12 +761,12 @@
     }
    },
    "openness": 7,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "linorobot2": {
    "repo": "linorobot/linorobot2",
    "url": "https://github.com/linorobot/linorobot2",
-   "stars": 1126,
+   "stars": 1127,
    "forks": 251,
    "open_issues": 56,
    "license": "Apache-2.0",
@@ -833,12 +833,12 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "open-duck-mini": {
    "repo": "apirrone/Open_Duck_Mini",
    "url": "https://github.com/apirrone/Open_Duck_Mini",
-   "stars": 4940,
+   "stars": 4948,
    "forks": 649,
    "open_issues": 35,
    "license": "Apache-2.0",
@@ -909,7 +909,7 @@
     }
    },
    "openness": 5,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "mini-pupper": {
    "repo": "mangdangroboticsclub/minipupper",
@@ -973,7 +973,7 @@
     }
    },
    "openness": 2,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "stair-traversal-tutorial": {
    "repo": "tu-darmstadt-ros-pkg/autonomous_stair_traversal_tutorial",
@@ -1033,7 +1033,7 @@
     }
    },
    "openness": 1,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "stair-climber-ivlabs": {
    "repo": "IvLabs/Stair-Climber",
@@ -1097,7 +1097,7 @@
     }
    },
    "openness": 2,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "poppy-humanoid": {
    "repo": "poppy-project/poppy-humanoid",
@@ -1181,14 +1181,14 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "reachy-mini": {
    "repo": "pollen-robotics/reachy_mini",
    "url": "https://github.com/pollen-robotics/reachy_mini",
-   "stars": 1739,
-   "forks": 369,
-   "open_issues": 181,
+   "stars": 1742,
+   "forks": 370,
+   "open_issues": 185,
    "license": "Apache-2.0",
    "archived": false,
    "default_branch": "main",
@@ -1265,18 +1265,18 @@
     }
    },
    "openness": 6,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "lerobot": {
    "repo": "huggingface/lerobot",
    "url": "https://github.com/huggingface/lerobot",
-   "stars": 29682,
-   "forks": 6340,
-   "open_issues": 1204,
+   "stars": 29692,
+   "forks": 6345,
+   "open_issues": 1208,
    "license": "Apache-2.0",
    "archived": false,
    "default_branch": "main",
-   "pushed_at": "2026-12-25T07:00:07Z",
+   "pushed_at": "2026-12-25T13:30:45Z",
    "description": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
    "latest_release": {
     "tag": "v0.7.1",
@@ -1341,7 +1341,7 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "awesome-open-source-robots": {
    "repo": "stephane-caron/awesome-open-source-robots",
@@ -1401,7 +1401,7 @@
     }
    },
    "openness": 1,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "awesome-robotic-arms": {
    "repo": "adafruit/awesome-open-source-robotic-arms",
@@ -1461,23 +1461,23 @@
     }
    },
    "openness": 1,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "awesome-humanoid-learning": {
    "repo": "YanjieZe/awesome-humanoid-robot-learning",
    "url": "https://github.com/YanjieZe/awesome-humanoid-robot-learning",
    "stars": 2943,
-   "forks": 178,
+   "forks": 179,
    "open_issues": 0,
    "license": "MIT",
    "archived": false,
    "default_branch": "main",
-   "pushed_at": "2026-12-24T13:10:44Z",
+   "pushed_at": "2026-12-25T13:20:30Z",
    "description": "A Paper List for Humanoid Robot Learning.",
    "latest_release": null,
    "commits_90d": 100,
    "commits_90d_capped": true,
-   "last_commit_at": "2026-12-24T13:10:40Z",
+   "last_commit_at": "2026-12-25T13:20:20Z",
    "files": 14,
    "submodules": [],
    "tree_truncated": false,
@@ -1525,7 +1525,7 @@
     }
    },
    "openness": 2,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "robot-descriptions": {
    "repo": "robot-descriptions/awesome-robot-descriptions",
@@ -1585,12 +1585,12 @@
     }
    },
    "openness": 1,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "asimov-v1": {
    "repo": "asimovinc/asimov-1",
    "url": "https://github.com/asimovinc/asimov-1",
-   "stars": 1638,
+   "stars": 1641,
    "forks": 261,
    "open_issues": 6,
    "license": "CERN-OHL-S-2.0",
@@ -1658,7 +1658,7 @@
     }
    },
    "openness": 6,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "robotis-op3": {
    "repo": "ROBOTIS-GIT/ROBOTIS-OP3",
@@ -1728,7 +1728,7 @@
     }
    },
    "openness": 3,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "open-manipulator-x": {
    "repo": "ROBOTIS-GIT/open_manipulator",
@@ -1804,13 +1804,13 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "parol6": {
    "repo": "Source-Robotics/PAROL6-Desktop-robot-arm",
    "url": "https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm",
-   "stars": 3752,
-   "forks": 439,
+   "stars": 3755,
+   "forks": 440,
    "open_issues": 0,
    "license": "CERN-OHL-S-2.0",
    "archived": false,
@@ -1888,7 +1888,7 @@
     }
    },
    "openness": 6,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "niryo-one": {
    "repo": "NiryoRobotics/niryo_one",
@@ -1956,7 +1956,7 @@
     }
    },
    "openness": 3,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "thor-arm": {
    "repo": "AngelLM/Thor",
@@ -2028,12 +2028,12 @@
     }
    },
    "openness": 3,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "turtlebot3": {
    "repo": "ROBOTIS-GIT/turtlebot3",
    "url": "https://github.com/ROBOTIS-GIT/turtlebot3",
-   "stars": 2127,
+   "stars": 2128,
    "forks": 1198,
    "open_issues": 23,
    "license": "Apache-2.0",
@@ -2104,7 +2104,7 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "mushr": {
    "repo": "prl-mushr/mushr",
@@ -2175,7 +2175,7 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "scuttle": {
    "repo": "scuttlerobot/SCUTTLE",
@@ -2239,13 +2239,13 @@
     }
    },
    "openness": 2,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "openbot": {
    "repo": "ob-f/OpenBot",
    "url": "https://github.com/ob-f/OpenBot",
-   "stars": 3991,
-   "forks": 722,
+   "stars": 3993,
+   "forks": 724,
    "open_issues": 32,
    "license": "MIT",
    "archived": false,
@@ -2323,13 +2323,13 @@
     }
    },
    "openness": 6,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "opencat": {
    "repo": "PetoiCamp/OpenCat-Quadruped-Robot",
    "url": "https://github.com/PetoiCamp/OpenCat-Quadruped-Robot",
-   "stars": 5679,
-   "forks": 681,
+   "stars": 5682,
+   "forks": 682,
    "open_issues": 8,
    "license": "MIT",
    "archived": false,
@@ -2400,13 +2400,13 @@
     }
    },
    "openness": 5,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "stanford-pupper": {
    "repo": "stanfordroboticsclub/StanfordQuadruped",
    "url": "https://github.com/stanfordroboticsclub/StanfordQuadruped",
-   "stars": 1843,
-   "forks": 671,
+   "stars": 1844,
+   "forks": 673,
    "open_issues": 24,
    "license": "MIT",
    "archived": false,
@@ -2464,7 +2464,7 @@
     }
    },
    "openness": 2,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "solo12": {
    "repo": "open-dynamic-robot-initiative/robot_properties_solo",
@@ -2536,7 +2536,7 @@
     }
    },
    "openness": 4,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   },
   "droid-dataset": {
    "repo": "droid-dataset/droid",
@@ -2605,7 +2605,7 @@
     }
    },
    "openness": 2,
-   "checked_at": "2026-12-25T11:07:10Z"
+   "checked_at": "2026-12-26T10:38:15Z"
   }
  }
 }
