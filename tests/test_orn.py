@@ -116,6 +116,32 @@ class Plumbing(unittest.TestCase):
             for nav in ('data-nav="home"', 'data-nav="lanes"', 'data-nav="ai"', 'data-nav="agents"', 'data-nav="ranking"'):
                 self.assertIn(nav, html, name)
 
+    def test_no_sticky_bottom_steward_bar(self):
+        app_js = (ROOT / "app.js").read_text(encoding="utf-8")
+        styles_css = (ROOT / "styles.css").read_text(encoding="utf-8")
+        for forbidden in ("mountStickyStewardBar", "sticky-steward-bar", "orn_bar_dismissed"):
+            self.assertNotIn(forbidden, app_js)
+            self.assertNotIn(forbidden, styles_css)
+
+    def test_footer_lead_with_purpose_button(self):
+        self.assertTrue((ROOT / "lead.html").exists())
+        for name in ("index.html", "lanes.html", "lane.html", "project.html", "agents.html", "ai.html"):
+            text = (ROOT / name).read_text(encoding="utf-8")
+            m = re.search(r"<footer\b[^>]*>(.*?)</footer>", text, re.S)
+            self.assertIsNotNone(m, name)
+            footer = m.group(1)
+            self.assertEqual(len(re.findall(r'href="lead\.html"', footer)), 1, name)
+            self.assertIn("Lead with Purpose", footer, name)
+            self.assertIn('data-vital-event="operator_applied"', footer, name)
+            self.assertIn('data-vital-path="/lead"', footer, name)
+        for p in (ROOT / "projects" / "index.html", ROOT / "projects" / "lerobot.html"):
+            text = p.read_text(encoding="utf-8")
+            m = re.search(r"<footer\b[^>]*>(.*?)</footer>", text, re.S)
+            self.assertIsNotNone(m, str(p))
+            footer = m.group(1)
+            self.assertEqual(len(re.findall(r'href="\.\./lead\.html"', footer)), 1, str(p))
+            self.assertIn("Lead with Purpose", footer, str(p))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -105,6 +105,13 @@ def sidebar(prefix: str) -> str:
       </aside>"""
 
 
+def site_footer(prefix: str, note_html: str) -> str:
+    return f"""<footer class="site-footer">
+          <p class="site-footer-meta">{note_html}</p>
+          <a class="footer-mission-btn" href="{prefix}lead.html" data-vital-event="operator_applied" data-vital-path="/lead">Lead with Purpose</a>
+        </footer>"""
+
+
 EXTRA_CSS = """<style>
 .live-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:14px 0 6px}
 .live-grid div{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
@@ -259,8 +266,7 @@ def project_page(p: dict, st: dict | None, siblings: list[dict], lanes: dict) ->
             <ul class="evidence-list">{related or '<li>No other entries yet.</li>'}</ul>
           </aside>
         </section>
-        <p class="note">Scores are automated and curated research signals, not endorsements or safety certifications.
-        Build and operate robots at your own risk. Source: <a href="{REPO}">{REPO.split('//', 1)[1]}</a>.</p>
+        {site_footer("../", f'Scores are automated and curated research signals, not endorsements or safety certifications. Build and operate robots at your own risk. Source: <a href="{REPO}">{REPO.split("//", 1)[1]}</a>.')}
       </main>
     </div>
   </body>
@@ -330,6 +336,7 @@ def hub_page(projects: list[dict], stats: dict, generated: str) -> str:
           submodules or other repositories don't. The curated scores on each page are a separate human review. To dispute
           a result or add a project, <a href="{REPO}/issues">open an issue</a>.</p>
         </section>
+        {site_footer("../", f'Open Robotics Nexus — automated and curated open-hardware signals. Source: <a href="{REPO}">{REPO.split("//", 1)[1]}</a>.')}
       </main>
     </div>
   </body>
